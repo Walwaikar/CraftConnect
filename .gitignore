@@ -1,0 +1,26 @@
+# Node
+dir_node_modules/
+*.log
+.env
+.env.local
+.vscode/
+/dist
+/.idea
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Firebase service account
+craftconnect-e6154-firebase-adminsdk-fbsvc-9e9108fde0.json
+
+# Build outputs
+build/
+node_modules
